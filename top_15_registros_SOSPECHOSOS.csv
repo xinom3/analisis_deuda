@@ -1,16 +1,16 @@
 ,nombre,monto_deuda,fecha_Aprox,notas
 0,Maria Elena y Jose Luis,35000,sn,sn
 1,Maria Elena y Jose Luis,30000,19 Sep,Don Jose
-2,Maria Elena y Jose Luis,12000,sn,sn
-3,Maria Elena y Jose Luis,8600,sn,sn
-4,Maria Elena y Jose Luis,5600,sn,Jose
-5,Maria Elena y Jose Luis,4400,9 Abril,sn
-6,Maria Elena y Jose Luis,4000,sn,de los pagos de 400
-7,Maria Elena y Jose Luis,4000,sn,Int. Pend.
-8,Maria Elena y Jose Luis,4000,sn,sn
-9,Maria Elena y Jose Luis,2640,sn,sn
-10,Maria Elena y Jose Luis,2500,sn,Chave
-11,Maria Elena y Jose Luis,2500,sn,sn
-12,Maria Elena y Jose Luis,1200,sn,Manuela
-13,Maria Elena y Jose Luis,1000,Mayo,sn
-14,Maria Elena y Jose Luis,1000,sn,Int. Pend.
+2,Maria Elena y Jose Luis,8600,sn,sn
+3,Maria Elena y Jose Luis,5600,sn,Jose
+4,Maria Elena y Jose Luis,4400,9 Abril,sn
+5,Maria Elena y Jose Luis,4000,sn,de los pagos de 400
+6,Maria Elena y Jose Luis,4000,sn,Int. Pend.
+7,Maria Elena y Jose Luis,2640,sn,sn
+8,Maria Elena y Jose Luis,2500,sn,Chave
+9,Maria Elena y Jose Luis,1200,sn,Manuela
+10,Maria Elena y Jose Luis,1000,Mayo,sn
+11,Maria Elena y Jose Luis,1000,sn,Int. Pend.
+12,Maria Elena y Jose Luis,500,sn,Int. Pend.
+13,Maria Elena y Jose Luis,400,sn,sn
+14,Maria Elena y Jose Luis,400,sn,Mireya

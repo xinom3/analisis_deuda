@@ -1,10 +1,12 @@
-# 📊 ANÁLISIS COMPARATIVO DE DEUDA - RESULTADOS
+# 📊 ANÁLISIS COMPARATIVO DE DEUDA - RESULTADOS (ACTUALIZADO)
 
-## 🚨 HALLAZGO CRÍTICO
+## 🚨 HALLAZGO CRÍTICO - MEJORADO
 
-**Mari está registrando $121,740.00 MÁS que lo que aparece en los registros de papá y mamá**
+**Mari está registrando $31,640.00 MÁS que lo que aparece en los registros de papá y mamá**
 
-Esta diferencia representa el **80.2% adicional** sobre lo que papá y mamá reconocen haber prestado.
+Esta diferencia representa el **20.8% adicional** sobre lo que papá y mamá reconocen haber prestado.
+
+✅ **Mejora respecto al análisis anterior: -$90,100 en la diferencia (74.1% reducción)**
 
 ---
 
@@ -16,24 +18,24 @@ Esta diferencia representa el **80.2% adicional** sobre lo que papá y mamá rec
 - **Saldo pendiente**: $122,029.00
 
 ### Lo que Mari dice que prestó:
-- **Total registrado**: $273,590.00
+- **Total registrado**: $183,490.00
 - **Total abonado**: $0.00 (¿?)
-- **Saldo pendiente**: $273,590.00
+- **Saldo pendiente**: $183,490.00
 
 ### La Discrepancia:
-- **Diferencia**: $121,740.00
-- **En 18 registros sin coincidencia**
+- **Diferencia**: $31,640.00
+- **En 15 registros sin coincidencia**
 - **Repartido en papá y mamá por Mari**
 
 ---
 
-## 🔴 TOP 3 MONTOS MÁS SOSPECHOSOS
+## 🎯 TOP 3 MONTOS MÁS SOSPECHOSOS
 
 1. **$35,000.00** - Sin fecha - Maria Elena
 2. **$30,000.00** - 19 Sep ("Don Jose") - Maria Elena  
-3. **$12,000.00** - Sin fecha - Maria Elena
+3. **$8,600.00** - Sin fecha - Maria Elena
 
-**Estos 3 montos suman $77,000 de los $119,740 "de más"**
+**Estos 3 montos suman $73,600 de los $101,240 "de más"**
 
 ---
 
@@ -45,10 +47,10 @@ Esta diferencia representa el **80.2% adicional** sobre lo que papá y mamá rec
 - ✅ `distribucion_montos.png` - Distribuciones estadísticas
 
 ### DATOS PARA ANÁLISIS (CSV)
-- ✅ `registros_mari_SIN_coincidencia.csv` - **18 registros sospechosos** (REVISAR PRIMERO)
+- ✅ `registros_mari_SIN_coincidencia.csv` - **15 registros sospechosos** (REVISAR PRIMERO)
 - ✅ `top_15_registros_SOSPECHOSOS.csv` - Top 15 para validación prioritaria
 - ✅ `papá_mama_limpios_consolidados.csv` - Todos los 28 registros de papá y mamá
-- ✅ `mari_registros_limpios.csv` - Todos los 46 registros de Mari
+- ✅ `mari_registros_limpios.csv` - Todos los 30 registros de Mari
 - ✅ `resumen_comparativo.csv` - Tabla resumen con diferencias
 
 ### NOTEBOOK COMPLETO
@@ -79,15 +81,15 @@ Esta diferencia representa el **80.2% adicional** sobre lo que papá y mamá rec
 
 ✓ **No están obligados** a pagar dinero que no aparece en los registros de papá/mamá
 
-✓ **Mari debe justificar** sus $119,740 adicionales con comprobantes
+✓ **Mari debe justificar** sus $31,640 adicionales con comprobantes
 
-✓ **18 registros sin coincidencia** es MUY significativo - no es error tipográfico
+✓ **15 registros sin coincidencia** - mejora significativa del análisis anterior
 
-✓ **7 registros sin fecha** (registrados como "sn") son especialmente sospechosos
+✓ **Varios registros sin fecha** (registrados como "sn") son especialmente sospechosos
 
 ✓ **Cero abonos registrados por Mari** es inusual si realmente prestó dinero
 
-✓ **Posible diferencia a pagar**: hasta $151,561 menos que lo que Mari reclama
+✓ **Posible diferencia a pagar**: hasta $61,461 menos que lo que Mari reclama
 
 ---
 
@@ -120,6 +122,6 @@ Esta diferencia representa el **80.2% adicional** sobre lo que papá y mamá rec
 
 ---
 
-**Análisis generado el 6 de diciembre de 2025**
+**Análisis generado el 7 de diciembre de 2025 - VERSIÓN ACTUALIZADA**
 
 *Para más detalles, abra `analisis.ipynb` en Jupyter Notebook*
